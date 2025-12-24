@@ -1,0 +1,6 @@
+First Name,Last Name,Profile picture,Email Address,Phone Number,Room Number,Subjects taught
+John,Doe,teacher1.jpg,john.doe@example.com,555-0101,101,Math,Physics
+Jane,Smith,teacher2.jpg,jane.smith@example.com,555-0102,102,English,History,Art
+Alice,Johnson,,alice.j@example.com,555-0103,103,Biology
+Bob,Brown,,bob.b@example.com,555-0104,104,Chemistry,Physics,Math,Biology,English
+Charlie,Davis,,charlie.d@example.com,555-0105,105,PE
